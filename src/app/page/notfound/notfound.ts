@@ -1,5 +1,5 @@
 /* Angular */
-import { Component, signal, OnInit } from '@angular/core';
+import { Component, signal, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -8,6 +8,7 @@ import { RouterLink } from '@angular/router';
     /* Angular */ RouterLink,
   ],
   templateUrl: './notfound.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './notfound.css',
 })
 export class Notfound implements OnInit {

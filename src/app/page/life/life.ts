@@ -1,5 +1,5 @@
 /* Angular */
-import { Component, AfterViewInit, ElementRef } from '@angular/core';
+import { Component, AfterViewInit, ElementRef, ChangeDetectionStrategy } from '@angular/core';
 import { Router } from '@angular/router';
 /* Service */
 import { Screen } from '../../app.screen';
@@ -8,6 +8,7 @@ import { Screen } from '../../app.screen';
   selector: 'app-life',
   imports: [],
   templateUrl: './life.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './life.css',
 })
 export class Life implements AfterViewInit {

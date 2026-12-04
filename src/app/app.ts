@@ -1,5 +1,5 @@
 /* Angular */
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet, RouterLink, RouterLinkActive } from '@angular/router';
 /* Service */
 import { Screen } from './app.screen';
@@ -10,6 +10,7 @@ import { Screen } from './app.screen';
     /* Angular */ RouterOutlet, RouterLink, RouterLinkActive,
   ],
   templateUrl: './app.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.css'
 })
 export class App {

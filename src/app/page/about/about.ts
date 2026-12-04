@@ -1,5 +1,5 @@
 /* Angular */
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 /* Service */
 import { Screen } from '../../app.screen';
@@ -8,6 +8,7 @@ import { Screen } from '../../app.screen';
   selector: 'app-about',
   imports: [],
   templateUrl: './about.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './about.css',
 })
 export class About {
