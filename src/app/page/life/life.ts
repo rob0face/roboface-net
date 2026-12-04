@@ -67,7 +67,7 @@ export class Life implements AfterViewInit {
     {
       heading: "2026-02-20",
       content: "오랜만에 DDLC를 하다가+그만 늦잠을 잤어요.",
-      action: { name: "저스트 모니카.", type: "monika", action: "monika" }
+      action: { name: "저스트 모니카.", icon: "folder", type: "monika", action: "monika" }
     },
     {
       heading: "2026-05-12",
@@ -75,12 +75,21 @@ export class Life implements AfterViewInit {
     },
     {
       heading: "2026-05-26",
-      content: "코스프레 의상을 질렀는데,+뭔지는 안알려줄거야.",
+      content: "코스프레 의상을 질렀는데,+뭔지는 안알려줄거예요.",
     },
     {
       heading: "2026-06-21",
       content: "킹누 - 하쿠지츠+감정적으로 힘든 시간을 보내는 중인데,+마침 내게 찾아온 이 노래의 가사는....",
       action: { name: "듣기", icon: "music_video", type: "openLink", action: "https://youtu.be/ony539T074w?si=B3NjMsCojy4n97WU" }
-    }
+    },
+    {
+      heading: "2026-12-04",
+      content: "해짐보 닷컴 재개장!+회사 웹사이트를 완전히 새로 만들었어요.+저는 백엔드를 맡고,+프론트엔드는 회사 AI가 맡은 결과물이죠.",
+      action: { name: "열기", icon: "open_in_new", type: "openLink", action: "https://haezimvocom.web.app" }
+    },
+    {
+      heading: "2026-12-04",
+      content: "이제 나도 경력직이다, 이 말이에요.+그것도 큰 경력으로.",
+    },
   ];
 }

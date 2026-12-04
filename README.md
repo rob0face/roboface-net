@@ -4,5 +4,5 @@ is a personal website for myself.
 
 ## Details
 > Technologies Used:
-- Angular (v20 --> v21)
+- Angular (v20 --> v21 --> v22)
 - GitHub Pages
